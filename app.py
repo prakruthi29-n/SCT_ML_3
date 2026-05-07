@@ -93,6 +93,6 @@ if uploaded_file is not None:
 # ===============================
 st.markdown("""
 ---
-### 👨‍💻 Developed by SaiKishore P  
+### 👨‍💻 Developed by Prakruthi N 
 🚀 Machine Learning Internship Project  
 """)
