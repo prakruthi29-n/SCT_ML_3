@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Machine Learning Task 03  
 ## 🐱🐶 Cat vs Dog Image Classification using SVM
 
@@ -32,3 +33,6 @@ It implements a **Support Vector Machine (SVM)** model with **HOG feature extrac
 ---
 
 
+=======
+# SCT_ML_3
+>>>>>>> 59f55cff588e9e09e1147345275697f74f15b308
