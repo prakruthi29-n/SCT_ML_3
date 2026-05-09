@@ -8,7 +8,7 @@ It implements a **Support Vector Machine (SVM)** model with **HOG feature extrac
 ---
 
 ## 🚀 Live Demo  
-👉 https://cat-dog-svm-classifier.streamlit.app/
+👉 https://sctml3-cyj7gfvxmacmttztsqqear.streamlit.app/
 
 ---
 
